@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c0b09">
+  <meta name="description" content="Muse 视频提示词库 Pro：按分类浏览、搜索并一键复制 366 条 Meta Muse 视频提示词与负面提示词。">
+  <title>Muse 视频提示词库 Pro</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">跳到提示词</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <p class="brand-kicker">Meta Muse</p>
+        <h1>Muse 视频提示词库 Pro</h1>
+        <p class="credits">原作者 kkvlove；托管 aprilwu1988；整理 haiming（@haimingip5n）；许可 MIT.</p>
+      </div>
+      <p class="header-stat" id="header-stat">正在读取提示词…</p>
+    </div>
+  </header>
+
+  <div class="tip-bar">
+    <p class="wrap tip">复制 → 粘贴进 Muse → 设画幅/时长 → 需要参考图先放图 → 翻车用负面提示词.</p>
+  </div>
+
+  <div class="wrap layout">
+    <aside class="sidebar">
+      <p class="side-title" id="cat-label">分类</p>
+      <nav class="cat-nav" id="cat-nav" aria-labelledby="cat-label"></nav>
+    </aside>
+
+    <main id="content">
+      <div class="toolbar">
+        <div class="search-field">
+          <label for="search">搜索</label>
+          <div class="search-box">
+            <input id="search" type="search" placeholder="标题、提示词、标签或编号" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="search">
+            <button type="button" class="search-clear" id="search-clear" hidden>清除</button>
+          </div>
+        </div>
+        <fieldset class="seg">
+          <legend>画幅</legend>
+          <div class="seg-row" id="aspect-filters">
+            <button type="button" data-aspect="all" aria-pressed="true">全部</button>
+            <button type="button" data-aspect="9:16" aria-pressed="false">9:16</button>
+            <button type="button" data-aspect="16:9" aria-pressed="false">16:9</button>
+          </div>
+        </fieldset>
+        <fieldset class="seg">
+          <legend>参考图</legend>
+          <div class="seg-row" id="ref-filters">
+            <button type="button" data-ref="all" aria-pressed="true">全部</button>
+            <button type="button" data-ref="yes" aria-pressed="false">需要</button>
+            <button type="button" data-ref="no" aria-pressed="false">不需要</button>
+          </div>
+        </fieldset>
+      </div>
+
+      <div class="results-bar">
+        <div>
+          <h2 id="results-title">纪实与风光</h2>
+          <p id="results-meta" aria-live="polite">加载中</p>
+        </div>
+        <button type="button" class="text-btn" id="reset" hidden>回到默认</button>
+      </div>
+
+      <div id="list" class="list"></div>
+      <button type="button" class="more" id="more" hidden>显示全部</button>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>原作者 kkvlove；托管 aprilwu1988；整理 haiming（@haimingip5n）；许可 MIT.</p>
+      <p>数据来源 <a href="https://github.com/aprilwu1988/muse-video-prompts-plus">aprilwu1988/muse-video-prompts-plus</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,4 +1,4 @@
-﻿# Muse 视频提示词库 Pro
+# Muse 视频提示词库 Pro
 
 **在线预览（推荐）：** [https://himing234-collab.github.io/muse-video-prompts-pro/](https://himing234-collab.github.io/muse-video-prompts-pro/)
 
@@ -6,7 +6,7 @@
 
 当前收录 **366** 条提示词，字段与上游 `prompts.json` 一致，没有改写或增补提示词。
 
-逛这个仓库的人直接点上面的链接就能打开预览站；仓库右侧 About 的 Website 也指向同一地址。
+别人打开这个仓库时：点上面的链接，或点仓库右侧 About 里的 Website，就能进预览站。GitHub 代码页本身不会内嵌网页，预览都在 Pages 上。
 
 ## 本地打开
 
@@ -42,4 +42,17 @@ npx --yes serve .
 - 原作者 kkvlove
 - 托管 aprilwu1988
 - 整理 haiming（@haimingip5n）
-- 许可：MIT
+- 许可 MIT（见 `LICENSE`，Copyright (c) 2026 kkvlove）
+
+本目录的 `data/prompts.json` 即该库的提示词数据。
+
+## 目录
+
+```
+index.html          页面
+assets/styles.css   样式
+assets/app.js       浏览、搜索、复制
+assets/favicon.svg  图标
+data/prompts.json   366 条提示词
+.github/workflows/pages.yml   GitHub Pages 自动部署
+```

@@ -5,12 +5,14 @@ on:
     branches: [main]
     paths:
       - 'collection/items.json'
+      - 'collection/index.html'
       - 'collection/tools/**'
       - 'collection/tests/**'
       - '.github/workflows/archive-review.yml'
   pull_request:
     paths:
       - 'collection/items.json'
+      - 'collection/index.html'
       - 'collection/tools/**'
       - 'collection/tests/**'
       - '.github/workflows/archive-review.yml'
@@ -36,6 +38,19 @@ jobs:
         run: python collection/tools/archive.py validate collection/items.json
       - name: Run archive regression tests
         run: python -m unittest discover -s collection/tests -v
+      - name: Verify website JavaScript syntax
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("collection/index.html").read_text(encoding="utf-8")
+          match = re.search(r"<script>(.*?)</script>", html, re.S)
+          if not match:
+              raise SystemExit("No inline JavaScript found")
+          Path("/tmp/muse-archive-site.js").write_text(match.group(1), encoding="utf-8")
+          PY
+          node --check /tmp/muse-archive-site.js
 
   issue-to-pr:
     if: github.event_name == 'workflow_dispatch'

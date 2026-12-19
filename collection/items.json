@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "id": "muse-space-feng-guang-ji-xian",
+    "title": "风光与极限运动合集",
+    "type": "web",
+    "category": "Muse Space",
+    "description": "风光与极限运动 Muse 视频空间。根据提供的页面截图，展示 49 件作品：景物风光 28 件、极限运动 21 件；含视频和图片。",
+    "sourceUrl": "https://muse.ai/s/feng-guang-yu-ji-xian-yun-dong-he-ji-af70axrsehfe/AAS384E_srMZdvxP8T-46uSFBY5ZBZnThtwF5XhOzF0",
+    "sourceItemId": "feng-guang-yu-ji-xian-yun-dong-he-ji-af70axrsehfe",
+    "license": "link-only",
+    "tags": [
+      "Muse Space",
+      "风光",
+      "极限运动",
+      "视频",
+      "图片"
+    ],
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "muse-space-zuo-pin-ku-gong-kai",
+    "title": "作品库公开版",
+    "type": "web",
+    "category": "Muse Space",
+    "description": "Muse 作品库公开版。根据提供的页面截图，共 51 件作品，涵盖圣诞超跑、机甲空战、高达镜头、列车、户外风光、新疆纪录片、中世纪剑与魔法、奇幻国度等分类。",
+    "sourceUrl": "https://muse.ai/s/zuo-pin-ku-gong-kai-ban-xfxo73st7kx0xev/CGbszzmMq5QDqxi_U1Jgc36PBzliHnmxrvDvkbV07Rc",
+    "sourceItemId": "zuo-pin-ku-gong-kai-ban-xfxo73st7kx0xev",
+    "license": "link-only",
+    "tags": [
+      "Muse Space",
+      "公开作品库",
+      "AI 视频",
+      "专题合集"
+    ],
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "muse-space-earth-online-selected",
+    "title": "地球 Online · AI 影像精选",
+    "type": "web",
+    "category": "Muse Space",
+    "description": "EARTH ONLINE · SELECTED WORKS。根据提供的页面截图，共 40 件精选内容：24 条视频、16 张静帧，覆盖风光地标、动物生态、微距静物与专题。",
+    "sourceUrl": "https://muse.ai/s/di-qiu-online-ai-ying-xiang-89c94f12-xki6xhxqex09x0x0xc/kA7fKI6pDVErhPGFlDCHBX1uNzd1jgPDqIEDGlKFaJs",
+    "sourceItemId": "di-qiu-online-ai-ying-xiang-89c94f12-xki6xhxqex09x0x0xc",
+    "license": "link-only",
+    "tags": [
+      "Muse Space",
+      "地球 Online",
+      "AI 影像",
+      "风光",
+      "纪录片"
+    ],
+    "createdAt": "2026-12-19"
+  }
+]

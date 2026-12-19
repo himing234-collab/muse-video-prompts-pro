@@ -9,6 +9,12 @@
 | [![风光与极限运动合集截图](assets/muse-spaces/space-landscape.webp)](https://muse.ai/s/feng-guang-yu-ji-xian-yun-dong-he-ji-af70axrsehfe/AAS384E_srMZdvxP8T-46uSFBY5ZBZnThtwF5XhOzF0) | [![作品库公开版截图](assets/muse-spaces/space-public-collection.webp)](https://muse.ai/s/zuo-pin-ku-gong-kai-ban-xfxo73st7kx0xev/CGbszzmMq5QDqxi_U1Jgc36PBzliHnmxrvDvkbV07Rc) | [![地球 Online · AI 影像精选截图](assets/muse-spaces/space-earth-online.webp)](https://muse.ai/s/di-qiu-online-ai-ying-xiang-89c94f12-xki6xhxqex09x0x0xc/kA7fKI6pDVErhPGFlDCHBX1uNzd1jgPDqIEDGlKFaJs) |
 | 49 件作品 · 风光 / 极限运动 | 51 件作品 · 多主题影像 | 40 件精选 · 影像与静帧 |
 
+> **⚠️ Muse 视频观看说明**
+>
+> 受 Muse 平台播放服务及作品访问权限设置影响，**部分视频可能出现播放卡顿、加载失败或无法打开**的情况。部分作品需要**登录 Muse 账号，并获得相应的访问授权**后才能观看。
+>
+> 如遇播放问题，请先登录 Muse 并确认该账号拥有观看权限；如仍有卡顿，可稍后重试。此仓库仅提供截图预览及原始链接，不负责 Muse 平台的视频播放服务。
+
 > 截图由作品整理者提供；此处只展示静态预览和原始 Space 入口，未抓取、复制或重新托管 Muse 视频。
 
 **[进入 Muse 创作资料库网页](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)**

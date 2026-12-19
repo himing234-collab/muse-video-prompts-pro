@@ -1,0 +1,122 @@
+name: "提交 Muse 创作作品"
+description: "提交视频、图片、网站、文档或提示词，供资料库维护者核验版权和内容后入库。"
+title: "[Muse 入库] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这是资料库的作品入库申请，不会自动公开发布。** 维护者审核通过后，可在 Actions 中运行 Archive Review 工作流，生成待审 Pull Request。请勿提交私人素材、账号凭据或未经授权的视频、图片及提示词全文。
+  - type: input
+    id: title
+    attributes:
+      label: 作品标题
+      placeholder: 请填写作品的真实标题
+    validations:
+      required: true
+  - type: dropdown
+    id: worktype
+    attributes:
+      label: 作品类型
+      options:
+        - 视频
+        - 图片
+        - 网站
+        - 提示词
+        - 文档
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 原始作品链接
+      description: 作品的官方或原始页面，不是随意转载的二级链接
+      placeholder: https://muse.ai/...
+    validations:
+      required: true
+  - type: input
+    id: source_id
+    attributes:
+      label: 来源作品编号
+      description: 来源系统里的唯一编号（如果有），用于去重
+      placeholder: 可留空
+  - type: input
+    id: media
+    attributes:
+      label: 可公开展示的媒体直链
+      description: 仅填写你拥有或已获授权公开展示的 HTTP(S) 直链
+      placeholder: https://.../video.mp4
+  - type: input
+    id: cover
+    attributes:
+      label: 封面图片直链
+      description: 如未取得许可，请留空
+      placeholder: https://.../cover.webp
+  - type: input
+    id: category
+    attributes:
+      label: 创作分类
+      placeholder: 纪录片 / 动作 / 奇幻 / 实验影像
+  - type: textarea
+    id: description
+    attributes:
+      label: 作品描述
+      description: 可写创作目标、内容特色、技术思路与镜头语言
+  - type: input
+    id: tags
+    attributes:
+      label: 标签
+      placeholder: 一镜到底, 35mm, 风光, 电影摄影
+  - type: input
+    id: author
+    attributes:
+      label: 作者与署名
+      placeholder: 作者 / 原始创作者
+  - type: input
+    id: model
+    attributes:
+      label: 生成模型
+      placeholder: Muse Video 2 / Muse Image 等
+  - type: input
+    id: aspect
+    attributes:
+      label: 画幅比例
+      placeholder: 16:9
+  - type: input
+    id: duration
+    attributes:
+      label: 视频时长
+      placeholder: 10s
+  - type: textarea
+    id: zh_prompt
+    attributes:
+      label: 中文提示词
+      description: 只提交自己创作或明确获准转载的全文
+  - type: textarea
+    id: en_prompt
+    attributes:
+      label: 英文提示词
+      description: 可留空
+  - type: textarea
+    id: neg_prompt
+    attributes:
+      label: 负面提示词
+      description: 可留空
+  - type: dropdown
+    id: license
+    attributes:
+      label: 公开许可状态
+      description: 未确定版权时请选最后一项；不要错误声明拥有版权。
+      options:
+        - 我拥有作品及素材的发布权
+        - 已取得公开转载 / 展示授权
+        - 仅收录来源链接，不搬运第三方素材和提示词全文
+        - 尚未确认授权（不得直接入库）
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我已核对来源、署名和授权状态；同意由维护者审核后决定是否公开入库。
+          required: true

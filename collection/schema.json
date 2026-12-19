@@ -1,0 +1,109 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/himing234-collab/muse-video-prompts-pro/blob/main/collection/schema.json",
+  "title": "Muse Creative Archive Item",
+  "description": "Versioned, provenance-aware public collection metadata. Publication additionally requires the standard-library validator.",
+  "type": "array",
+  "maxItems": 10000,
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "title",
+      "type",
+      "license"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^[a-z0-9][a-z0-9-]{2,79}$"
+      },
+      "title": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 160
+      },
+      "type": {
+        "enum": [
+          "video",
+          "image",
+          "web",
+          "prompt",
+          "document"
+        ]
+      },
+      "category": {
+        "type": "string"
+      },
+      "description": {
+        "type": "string"
+      },
+      "sourceUrl": {
+        "type": "string",
+        "format": "uri",
+        "description": "Original source item or landing page"
+      },
+      "sourceItemId": {
+        "type": "string",
+        "description": "Optional stable ID at source"
+      },
+      "mediaUrl": {
+        "type": "string",
+        "format": "uri",
+        "description": "Direct licensed media file"
+      },
+      "cover": {
+        "type": "string",
+        "format": "uri",
+        "description": "Licensed cover image"
+      },
+      "promptZh": {
+        "type": "string"
+      },
+      "promptEn": {
+        "type": "string"
+      },
+      "negativePrompt": {
+        "type": "string"
+      },
+      "model": {
+        "type": "string"
+      },
+      "duration": {
+        "type": "string"
+      },
+      "aspectRatio": {
+        "type": "string"
+      },
+      "tags": {
+        "type": "array",
+        "maxItems": 30,
+        "items": {
+          "type": "string",
+          "maxLength": 64
+        }
+      },
+      "author": {
+        "type": "string"
+      },
+      "license": {
+        "enum": [
+          "owned",
+          "permission",
+          "link-only",
+          "unverified"
+        ]
+      },
+      "createdAt": {
+        "type": "string",
+        "description": "YYYY-MM-DD date"
+      },
+      "issueUrl": {
+        "type": "string",
+        "format": "uri",
+        "description": "Reviewable submission issue URL"
+      }
+    },
+    "additionalProperties": true
+  }
+}

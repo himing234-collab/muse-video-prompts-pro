@@ -1,71 +1,68 @@
-# Muse 创作档案馆
+# Muse Creative Archive · 可持续更新的创作资料库
 
-- 在线网站：[Muse Creative Archive](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)
-- 提示词原站：[366 条视频提示词](https://himing234-collab.github.io/muse-video-prompts-pro/)
-- Muse 来源：[作品库公开版](https://muse.ai/library/artifacts/zuo-pin-ku-gong-kai-ban)
+- [正式网站](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)
+- [作品投稿表单](https://github.com/himing234-collab/muse-video-prompts-pro/issues/new?template=muse-work.yml)
+- [自动化校验与审核](https://github.com/himing234-collab/muse-video-prompts-pro/actions/workflows/archive-review.yml)
+- [原始 366 条提示词网站](https://himing234-collab.github.io/muse-video-prompts-pro/)
+- [用户提供的 Muse 原始公开作品库](https://muse.ai/library/artifacts/zuo-pin-ku-gong-kai-ban)
 
-## 当前状态
+## 已经具备的能力
 
-已创建独立作品库子站（视频、图片、提示词），包含分类筛选、全文搜索、封面展示、视频播放、作品详情、提示词复制、JSON 导入导出、浏览器新增草稿。
+**统一浏览**：实时读取 collection/items.json 中经审核的作品，并合并展示 data/prompts.json 中原有的 366 条只读视频提示词。支持视频、图片、网站、文档、提示词筛选、搜索、分页、媒体预览、完整提示词复制、来源查看。原有提示词的源文件不重复存档。
 
-Muse 来源页面暂无法通过自动化页面接口读取，因此 collection/items.json 初始为 []。原站 366 条视频提示词仍保留在仓库根目录；不能把原始链接当成已采集的成品。
+**内容规范**：每个作品可记录稳定 ID、标题、分类、说明、来源页面、源作品 ID、作者、许可证状态、封面和媒体直链、中英提示词、负面提示词、生成模型、时长、画幅、标签、日期和审核 Issue 链接。参见 [schema.json](schema.json)。
 
-## 收录作品流程
+**质量关卡**：collection/tools/archive.py 提供数据校验、重复项检测、来源与授权检查、CSV 合并导入、GitHub Issue 表单转结构化记录等功能；GitHub Actions 在推送或 PR 时自动执行验证和回归测试。
 
-1. 在作品库页面点击“新增作品”，填写标题、类型、媒体 URL、提示词、封面、来源、作者和许可状态。
-2. 在当前浏览器暂存（仅 localStorage，不同步 GitHub）。
-3. 点击“导出馆藏 JSON”，得到 muse-collection-items.json。
-4. 打开仓库的 collection/items.json 编辑页面，将导出文件内容替换进去，Commit changes。
-5. GitHub Pages 的既有 Actions 工作流会自动部署 main 分支，网页重新加载即可读取更新后的作品。
+**安全边界**：第三方素材如果只获准链接引用，则保留原标题、创作说明、来源、署名，但不嵌入或转载封面、视频和提示词全文；未核实的内容不得公开入库。不要上传账号 Token/Cookie、私人作品、未经许可的肖像或受保护文件。
 
-注意：若你在其他设备已经更新过远端 items.json，请先合并数据，避免覆盖新作品。
+## 每新增一件作品：标准工作流
 
-## JSON 字段
+1. 打开 [Muse 入库表单](https://github.com/himing234-collab/muse-video-prompts-pro/issues/new?template=muse-work.yml)。提交一件作品的真实来源、创作信息和授权状态。
+2. 维护者核对原作品、视频/图片实际播放、封面、提示词出处、作者以及转载许可。
+3. 维护者打开 [Archive Actions](https://github.com/himing234-collab/muse-video-prompts-pro/actions/workflows/archive-review.yml)，选择 Run workflow，填写 GitHub Issue 编号 issue_number。
+4. Actions 从该 Issue 生成作品 JSON，检查重复和许可，自动发起**待人工审核的 Pull Request**。
+5. 审核通过后合并 PR 至 main；GitHub Pages 自动重新部署，公开站点显示新增作品。
 
-collection/items.json 是数组，单条项目允许字段：
+说明：仓库 Settings → Actions → General 需允许 GitHub Actions 创建 Pull Request，否则工作流最后的创建 PR 步骤可能失败。CI 校验已实测成功，但尚未通过真实投稿完成 Issue→PR 的端到端演练。
 
-- id：唯一 ID，编辑前后保持稳定
-- title：标题（必填）
-- type：video、image 或 prompt
-- category：分类
-- description：创作说明
-- cover：封面图片 URL
-- mediaUrl：视频 / 图片直链（适合浏览器播放或显示）
-- promptZh、promptEn、negativePrompt：中英完整提示词 / 负面提示词
-- model、duration、aspectRatio：模型、时长、画幅
-- tags：字符串数组
-- sourceUrl：来源页面 URL
-- author：作者
-- license：owned、permission、link-only 或 unverified
-- createdAt：创建日期（YYYY-MM-DD）
+## 从 CSV 批量导入
 
-示例仅表示结构，不是真实作品：
+复制 [CSV 导入表头](templates/import.csv)，填入真实且合法的作品信息后，在仓库根目录执行：
 
-    [
-      {
-        "id":"sample-001",
-        "title":"示例作品（请替换）",
-        "type":"video",
-        "mediaUrl":"https://example.com/film.mp4",
-        "cover":"https://example.com/cover.jpg",
-        "promptZh":"提示词文本",
-        "sourceUrl":"https://example.com/source",
-        "license":"unverified",
-        "tags":["一镜到底"]
-      }
-    ]
+    python collection/tools/archive.py csv own-export.csv --output collection/preview.json
 
-## 版权、安全与隐私
+检查 preview.json 后，通过分支和 PR 更新正式列表：
 
-- **代码和素材版权分开**：原仓库 MIT 许可证不表示用户媒体和第三方素材均已获 MIT 授权。
-- 如果没有转载 / 使用许可，仅保留素材出处及链接，不要复制并公开上传视频、图片或第三方提示词全文。
-- 不要在公开仓库中提交私人作品、未授权肖像、登录凭据和带隐私数据的图片。
-- 大体积视频建议交由受控的媒体存储或原始提供者托管，仓库只保存已获许可的媒体引用和检索元数据。
+    python collection/tools/archive.py csv own-export.csv --output collection/items.json --merge
+    python collection/tools/archive.py validate collection/items.json
+    python -m unittest discover -s collection/tests -v
+
+CSV 的 id 字段必须稳定且唯一；合并时相同 ID 会更新，重复媒体和重复来源编号会被验证器拒绝。不要直接覆盖别人对 items.json 的编辑。
+
+## 当前来源状态
+
+- **366 条原有提示词**：已接入，数据来自既有提示词仓库，显示为只读提示词条目。它们不是 366 个已生成视频。
+- **Muse 原始作品网站**：目前公开抓取接口无法读取用户提供的 muse.ai 页面，collection/items.json 尚未采集到该页面的图片或视频。禁止绕过访问限制或自行声称已批量下载。
+- **追加素材路径**：使用原作者允许的分享、下载或官方导出文件（HTML、CSV、JSON、图片或视频），以规范化记录导入；对大视频可只维护受许可的播放地址和封面。
+
+## 文件结构
+
+- collection/index.html — 作品库网站
+- collection/items.json — 已发布的人工审查作品
+- collection/schema.json — 数据结构标准
+- collection/tools/archive.py — 校验与导入程序（仅 Python 标准库）
+- collection/tests/test_archive.py — 自动测试
+- collection/templates/import.csv — 批量导入表头
+- .github/ISSUE_TEMPLATE/muse-work.yml — 入库投稿表单
+- .github/workflows/archive-review.yml — 验证和 Issue→PR 审核工作流
+- .github/workflows/pages.yml — GitHub Pages 自动发布
+- data/prompts.json — 原有 366 条提示词原始资料
 
 ## 本地预览
 
-在仓库根目录执行：
+在仓库根目录运行：
 
     python -m http.server 8000
 
-然后浏览器打开 http://127.0.0.1:8000/collection/ （不要直接双击 index.html，因为浏览器可能禁止读取 items.json）。
+然后打开 http://127.0.0.1:8000/collection/ 。直接双击打开 HTML 时，浏览器可能阻止读取 JSON。

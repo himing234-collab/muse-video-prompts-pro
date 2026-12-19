@@ -1,5 +1,19 @@
 # Muse 视频提示词库 Pro
 
+## Muse Spaces · 精选作品截图
+
+以下是三个 Muse Space 的**真实页面截图**，点击任意缩略图即可打开对应的原始 Muse Space。
+
+| 风光与极限运动合集 | 作品库公开版 | 地球 Online · AI 影像精选 |
+| :---: | :---: | :---: |
+| [![风光与极限运动合集截图](assets/muse-spaces/space-landscape.webp)](https://muse.ai/s/feng-guang-yu-ji-xian-yun-dong-he-ji-af70axrsehfe/AAS384E_srMZdvxP8T-46uSFBY5ZBZnThtwF5XhOzF0) | [![作品库公开版截图](assets/muse-spaces/space-public-collection.webp)](https://muse.ai/s/zuo-pin-ku-gong-kai-ban-xfxo73st7kx0xev/CGbszzmMq5QDqxi_U1Jgc36PBzliHnmxrvDvkbV07Rc) | [![地球 Online · AI 影像精选截图](assets/muse-spaces/space-earth-online.webp)](https://muse.ai/s/di-qiu-online-ai-ying-xiang-89c94f12-xki6xhxqex09x0x0xc/kA7fKI6pDVErhPGFlDCHBX1uNzd1jgPDqIEDGlKFaJs) |
+| 49 件作品 · 风光 / 极限运动 | 51 件作品 · 多主题影像 | 40 件精选 · 影像与静帧 |
+
+> 截图由作品整理者提供；此处只展示静态预览和原始 Space 入口，未抓取、复制或重新托管 Muse 视频。
+
+**[进入 Muse 创作资料库网页](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)**
+
+---
 **新增 Muse 创作档案馆（视频 / 图片 / 网站 / 提示词）：** [https://himing234-collab.github.io/muse-video-prompts-pro/collection/](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)
 
 **投稿与审核：** [提交一件作品](https://github.com/himing234-collab/muse-video-prompts-pro/issues/new?template=muse-work.yml)，审核通过后 PR 合并即可发布。现有 366 条提示词已在新站统一检索，Muse 外部媒体仍需逐项入库。详见 [作品库文档](collection/README.md)。

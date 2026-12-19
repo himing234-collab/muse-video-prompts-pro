@@ -1,0 +1,85 @@
+name: Muse Archive - Validate and Curate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'collection/items.json'
+      - 'collection/tools/**'
+      - 'collection/tests/**'
+      - '.github/workflows/archive-review.yml'
+  pull_request:
+    paths:
+      - 'collection/items.json'
+      - 'collection/tools/**'
+      - 'collection/tests/**'
+      - '.github/workflows/archive-review.yml'
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: 'Reviewed Muse submission issue number; creates PR without publishing'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate provenance, license and duplicates
+        run: python collection/tools/archive.py validate collection/items.json
+      - name: Run archive regression tests
+        run: python -m unittest discover -s collection/tests -v
+
+  issue-to-pr:
+    if: github.event_name == 'workflow_dispatch'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Load verified submission issue (read-only)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ inputs.issue_number }}
+        shell: bash
+        run: |
+          if [[ ! "$ISSUE_NUMBER" =~ ^[0-9]+$ ]]; then
+            echo "issue_number must be a positive integer" >&2
+            exit 1
+          fi
+          gh api "repos/@@DOLLAR${{GITHUB_REPOSITORY}/issues/@@DOLLAR${{ISSUE_NUMBER}" > /tmp/muse-archive-issue.json
+      - name: Transform and validate submission
+        run: |
+          python collection/tools/archive.py issue --issue-json /tmp/muse-archive-issue.json
+          python collection/tools/archive.py validate collection/items.json
+      - name: Open curator review PR (does NOT publish automatically)
+        id: cpr
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          branch: archive/issue-${{ inputs.issue_number }}
+          base: main
+          delete-branch: true
+          add-paths: collection/items.json
+          commit-message: 'archive: curate submission #${{ inputs.issue_number }}'
+          title: 'archive: review Muse submission #${{ inputs.issue_number }}'
+          body: |
+            Automated import from #${{ inputs.issue_number }}.
+
+            A maintainer must inspect source, authorship, rights, media playback and prompts before merging. No external media was downloaded.
+      - name: Print PR link
+        if: steps.cpr.outputs.pull-request-url != ''
+        run: echo "Review PR ${{ steps.cpr.outputs.pull-request-url }}"

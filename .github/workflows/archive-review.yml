@@ -60,7 +60,7 @@ jobs:
             echo "issue_number must be a positive integer" >&2
             exit 1
           fi
-          gh api "repos/@@DOLLAR${{GITHUB_REPOSITORY}/issues/@@DOLLAR${{ISSUE_NUMBER}" > /tmp/muse-archive-issue.json
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" > /tmp/muse-archive-issue.json
       - name: Transform and validate submission
         run: |
           python collection/tools/archive.py issue --issue-json /tmp/muse-archive-issue.json

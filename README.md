@@ -1,5 +1,9 @@
 # Muse 视频提示词库 Pro
 
+**新增 Muse 创作档案馆（视频 / 图片 / 网站 / 提示词）：** [https://himing234-collab.github.io/muse-video-prompts-pro/collection/](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)
+
+**投稿与审核：** [提交一件作品](https://github.com/himing234-collab/muse-video-prompts-pro/issues/new?template=muse-work.yml)，审核通过后 PR 合并即可发布。现有 366 条提示词已在新站统一检索，Muse 外部媒体仍需逐项入库。详见 [作品库文档](collection/README.md)。
+
 **在线预览（推荐）：** [https://himing234-collab.github.io/muse-video-prompts-pro/](https://himing234-collab.github.io/muse-video-prompts-pro/)
 
 一个静态网页，用来浏览、搜索并复制 Meta Muse 视频提示词。页面是简体中文，不需要后端，也不需要登录。

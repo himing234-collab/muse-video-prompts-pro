@@ -1,3 +1,5 @@
+# Muse 视频提示词库 Pro
+
 ## 🎬 最新成片 · 地球Online4 · 风光故事版 v2（2:55）
 
 [![地球Online4 · 风光故事版 v2 · 2:55 预览（点击在线播放）](assets/showcase/earth-online4-v2-preview.gif)](https://himing234-collab.github.io/muse-video-prompts-pro/#showcase)
@@ -7,7 +9,6 @@
 Codex 当导演、BeefTV 当画布、Muse Image / Muse Video 出镜头：12 天把一支旅行 vlog 逐帧复刻成 AI 风光纪录片——67 刀、5259 帧，切点一帧不差；19 个景点，93 条风光镜 + 97 张动物图；所有镜头从素材第 1 秒后起切，并插入 3 条当地真实物种的动物视频。视频文件托管在本仓库 `collection/media/earth-online4-v2/`（720p；GitHub 单文件上限 100MB，1080p 母版未上传）。
 
 ---
-# Muse 视频提示词库 Pro
 
 ## Muse Spaces · 精选作品截图
 

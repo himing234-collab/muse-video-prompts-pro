@@ -19,6 +19,15 @@
 
 **[进入 Muse 创作资料库网页](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)**
 
+## 🎬 最新成片 · 地球Online4 · 风光故事版 v2（2:55）
+
+Codex × BeefTV × Muse 工作流作品：67 刀、5259 帧，与参考片逐帧对齐；19 个景点，93 条风光镜 + 97 张动物图；全部镜头从素材第 1 秒后起切，插入 3 条当地真实物种的动物视频。
+
+- 在线播放：[主页精选成片](https://himing234-collab.github.io/muse-video-prompts-pro/#showcase)
+- 作品档案与提示词：[Muse 创作档案馆](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)（条目 `earth-online4-story-v2-2m55`）
+- 文件：`collection/media/earth-online4-v2/`（720p 成片 38.7 MB、封面、逐刀对照图、剪辑 EDL）
+
+
 ---
 **新增 Muse 创作档案馆（视频 / 图片 / 网站 / 提示词）：** [https://himing234-collab.github.io/muse-video-prompts-pro/collection/](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)
 

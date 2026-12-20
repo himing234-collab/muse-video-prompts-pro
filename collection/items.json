@@ -1,5 +1,43 @@
 [
   {
+    "id": "earth-online4-story-v2-2m55",
+    "title": "地球Online4 · 风光故事版「一比一复刻」2:55 · v2（去首秒 + 动物插入）",
+    "type": "video",
+    "category": "AI 纪录片 · 风光",
+    "description": "Codex 当导演、BeefTV 当画布、Muse Image / Muse Video 出镜头：12 天把一支 B 站旅行 vlog 逐帧复刻成 AI 风光纪录片。67 刀、5259 帧、2:55.30，切点与参考片一帧不差；19 个景点各按「名胜 → 景区 → 山海收尾」铺镜，用到 60 条风光镜头。v2 全部镜头从素材第 1 秒后起切（避开图生视频首秒发软），并插入 3 条当地真实物种的动物视频：冰岛北极狐、大溪地座头鲸母子、北极熊。字幕按参考用华文行楷重绘，不复刻水印与贴纸。配乐为临时对版轨，正式发布前替换有版权曲。",
+    "sourceUrl": "https://muse.ai/s/di-qiu-online-ai-ying-xiang-89c94f12-xki6xhxqex09x0x0xc/kA7fKI6pDVErhPGFlDCHBX1uNzd1jgPDqIEDGlKFaJs",
+    "mediaUrl": "https://himing234-collab.github.io/muse-video-prompts-pro/collection/media/earth-online4-v2/earth-online4-v2-720p.mp4",
+    "cover": "https://himing234-collab.github.io/muse-video-prompts-pro/collection/media/earth-online4-v2/earth-online4-v2-cover.jpg",
+    "promptZh": "【视频提示词公式】起=镜头初始对准什么；运镜=按 24fps 实拍节奏怎么动，景别与曝光全程不变；止=画面如何稳定收束。24fps/180度快门/自然运动模糊/无变速无特效/结尾1秒稳定。\n【示例 E05-B 天堂湾企鹅】起=长焦对准蓝色冰脊上的巴布亚企鹅队列；运镜=按24fps实拍节奏三脚架固定长焦，只录企鹅行进与跃入水中的瞬间，景别与曝光全程不变；止=企鹅队列、跃起的一只与水面涟漪稳定收束。24fps/180度快门/自然运动模糊/无变速无特效/结尾1秒稳定。",
+    "promptEn": "【Image prompt formula】scene (light / scale / subject action) + camera body, lens, focal length, aperture, shutter + position & composition + documentary style header + negative constraints + 'This is an image generation request - output the image, do not answer with text.'\n【Example E05-B】On the Antarctic Peninsula at Paradise Bay, a line of Gentoo penguins walks along a low ridge of blue glacier ice beside the sea, following each other toward the water. One penguin has just leapt from the ice edge and hangs above the water with a small splash below it. The birds show white bellies, black backs and bright orange-red beaks. Behind them lies a pale blue iceberg and calm dark water, under soft overcast morning light. shot on Canon EOS R5 Mark II with RF 100-300mm f/2.8L IS at 300mm, f/4, ISO 800, 1/1600s, from a low rise above the ice, penguins along a diagonal from the lower left, soft overcast light. authentic natural-history documentary photograph, BBC Natural History Unit production standard, National Geographic editorial photography, a real unedited photo taken on location, true-to-life colors with muted natural saturation, natural ambient light only, honest documentary framing, restrained natural contrast, ultra-wide 16:9 composition, photorealistic natural textures and detail.",
+    "negativePrompt": "Negative constraints: no people, no faces, no text, no watermark, no logo, no artificial glow, no glowing particles, no light rays, no lens flare, no volumetric light, no fantasy atmosphere, no oversaturated colors, no HDR effect, no added fog or smoke, no dreamy bokeh exaggeration, no CGI look, no illustration or painting style, no satellite-map look. This is an image generation request - output the image, do not answer with text.",
+    "model": "Muse Image → Muse Video（image_to_video，单镜 5s）",
+    "duration": "2:55.30（成片 175.3s）· 67 刀 · 5259 帧 @30fps",
+    "aspectRatio": "16:9",
+    "tags": [
+      "地球Online4",
+      "AI 纪录片",
+      "风光",
+      "一比一复刻",
+      "逐帧对齐",
+      "Muse Video",
+      "Muse Image",
+      "BeefTV",
+      "Codex",
+      "动物",
+      "工作流"
+    ],
+    "author": "haiming（Tim）· Codex × BeefTV × Muse 工作流",
+    "license": "owned",
+    "createdAt": "2026-12-19",
+    "gallery": [
+      "https://himing234-collab.github.io/muse-video-prompts-pro/collection/media/earth-online4-v2/compare-cuts-1.jpg",
+      "https://himing234-collab.github.io/muse-video-prompts-pro/collection/media/earth-online4-v2/compare-cuts-2.jpg"
+    ],
+    "editList": "https://himing234-collab.github.io/muse-video-prompts-pro/collection/media/earth-online4-v2/earth-online4-v2-edit-list.csv",
+    "workflowNote": "拉片出切点表 → 分镜与提示词 → 首帧 → 图生视频 → 抽帧审片/换节点回炉 → EDL 逐刀渲染对齐参考切点。详见仓库 README。"
+  },
+  {
     "id": "muse-space-feng-guang-ji-xian",
     "title": "风光与极限运动合集",
     "type": "web",

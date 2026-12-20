@@ -1,3 +1,12 @@
+## 🎬 最新成片 · 地球Online4 · 风光故事版 v2（2:55）
+
+[![地球Online4 · 风光故事版 v2 · 2:55 预览（点击在线播放）](assets/showcase/earth-online4-v2-preview.gif)](https://himing234-collab.github.io/muse-video-prompts-pro/#showcase)
+
+**▶ 点击上面的预览，在 Pages 主页在线播放完整成片（2:55 · 720p）** · [打开播放页](https://himing234-collab.github.io/muse-video-prompts-pro/#showcase) · [作品档案与提示词](https://himing234-collab.github.io/muse-video-prompts-pro/collection/) · [视频直链 mp4](https://himing234-collab.github.io/muse-video-prompts-pro/collection/media/earth-online4-v2/earth-online4-v2-720p.mp4)
+
+Codex 当导演、BeefTV 当画布、Muse Image / Muse Video 出镜头：12 天把一支旅行 vlog 逐帧复刻成 AI 风光纪录片——67 刀、5259 帧，切点一帧不差；19 个景点，93 条风光镜 + 97 张动物图；所有镜头从素材第 1 秒后起切，并插入 3 条当地真实物种的动物视频。视频文件托管在本仓库 `collection/media/earth-online4-v2/`（720p；GitHub 单文件上限 100MB，1080p 母版未上传）。
+
+---
 # Muse 视频提示词库 Pro
 
 ## Muse Spaces · 精选作品截图
@@ -18,14 +27,6 @@
 > 截图由作品整理者提供；此处只展示静态预览和原始 Space 入口，未抓取、复制或重新托管 Muse 视频。
 
 **[进入 Muse 创作资料库网页](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)**
-
-## 🎬 最新成片 · 地球Online4 · 风光故事版 v2（2:55）
-
-Codex × BeefTV × Muse 工作流作品：67 刀、5259 帧，与参考片逐帧对齐；19 个景点，93 条风光镜 + 97 张动物图；全部镜头从素材第 1 秒后起切，插入 3 条当地真实物种的动物视频。
-
-- 在线播放：[主页精选成片](https://himing234-collab.github.io/muse-video-prompts-pro/#showcase)
-- 作品档案与提示词：[Muse 创作档案馆](https://himing234-collab.github.io/muse-video-prompts-pro/collection/)（条目 `earth-online4-story-v2-2m55`）
-- 文件：`collection/media/earth-online4-v2/`（720p 成片 38.7 MB、封面、逐刀对照图、剪辑 EDL）
 
 
 ---
